@@ -1,0 +1,20 @@
+{
+  "identities": [
+    {
+      "name": "company",
+      "credentials": [
+        {
+          "accessKey": "companykey",
+          "secretKey": "companysecret123"
+        }
+      ],
+      "actions": [
+        "Admin",
+        "Read",
+        "List",
+        "Tagging",
+        "Write"
+      ]
+    }
+  ]
+}
